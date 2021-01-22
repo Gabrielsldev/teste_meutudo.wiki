@@ -47,19 +47,29 @@ Algumas das questões que podemos fazer sobre a pandemia da COVID-19 são:
 
 De acordo com os gráficos gerados podemos tirar algumas conclusões (os dados apresentados vão até o dia 19/01/2021, mas é possível baxar um dataset mais atualizado no site [Coronavírus Brasil](https://covid.saude.gov.br/)):
 
-* O primeiro gráfico mostra o **número de casos acumulados no Brasil:**
+O primeiro gráfico mostra o **número de casos acumulados no Brasil:**
 ![Casos Acumulados no Brasil](https://github.com/Gabrielsldev/teste_meutudo/blob/main/COVID-19/imagens/casos_acum_br.png)
-  * Podemos observar que a linha encontra-se em plena ascensão, ou seja, o número de casos acumulados no país está crescendo de forma acelerada.
-    * Isso nos mostra que não houve desaceleração da pandemia nas últimas semanas, o que justifica as medidas de isolamento social, o uso de máscara e os demais instrumentos utilizados pelos governos estaduais para tentar conter as contaminações.
+* Podemos observar que a linha encontra-se em plena ascensão, ou seja, o número de casos acumulados no país está crescendo de forma acelerada.
+  * Isso nos mostra que não houve desaceleração da pandemia nas últimas semanas, o que justifica as medidas de isolamento social, o uso de máscara e os demais instrumentos utilizados pelos governos estaduais para tentar conter as contaminações.
 
-* O segundo gráfico mostra o **número de casos casos novos no Brasil:**
+O segundo gráfico mostra o **número de casos casos novos no Brasil:**
 ![Número de casos novos no Brasil](https://github.com/Gabrielsldev/teste_meutudo/blob/main/COVID-19/imagens/casos_novos_br.png)
-  * Podemos ver que, após uma queda dos casos novos ente outubro e novembro de 2020, houve uma retomada no número de contaminações a partir de dezembro.
-    * Essa informação é corroborada pelo primeiro gráfico apresentado, em que é demonstrado que o número total de casos vem crescendo de forma acelerada.
-    * Observa-se gaps nesse gráfico. Acredita-se que isso se deve pelo atraso na publicação dos casos em determinados dias da semana, como sábados, domingos e feriados.
+* Podemos ver que, após uma queda dos casos novos ente outubro e novembro de 2020, houve uma retomada no número de contaminações a partir de dezembro.
+  * Essa informação é corroborada pelo primeiro gráfico apresentado, em que é demonstrado que o número total de casos vem crescendo de forma acelerada.
+  * Observa-se gaps nesse gráfico. Acredita-se que isso se deve pelo atraso na publicação dos casos em determinados dias da semana, como sábados, domingos e feriados.
 
-* O terceiro gráfico é interessante, apesar de mostrar uma informação que é esperada. A **concentração do número de óbitos por estado:**
+
+**Assim, fica demontrado que o número de casos está aumentando e que a pandemia ainda está em estágio de aceleração.**
+
+O terceiro gráfico é interessante, apesar de mostrar uma informação que é esperada. A **concentração do número de óbitos por estado:**
 ![Mapa - Óbitos por estado](https://github.com/Gabrielsldev/teste_meutudo/blob/main/COVID-19/imagens/obitos_por_estado_mapa.png)
-  * Como é esperado, estados mais populosos concentram um maior número de óbitos. Podemos observar que estados do sudeste como SP, RJ e MG estão entre os estados com maior número de óbitos.
+* Como é esperado, estados mais populosos concentram um maior número de óbitos. Podemos observar que estados do sudeste como SP, RJ e MG estão entre os estados com maior número de óbitos.
+* A mesma informação pode ser vista no gráfico de barras abaixo:
+![Número de Óbitos por Estado](https://github.com/Gabrielsldev/teste_meutudo/blob/main/COVID-19/imagens/casos_acum_uf.png)
 
+O quarto gráfico também mostra uma informação que é esperada. O **número de casos acumulados por estado e que, quanto maior a população, maior o número de casos:**
+![Casos Acumulados por Estado](https://github.com/Gabrielsldev/teste_meutudo/blob/main/COVID-19/imagens/casos_uf.png)
+* Aplicou-se uma **regressão linear nessa relação**, que nos mostra o que é esperado:
+![Regressão Linear](https://github.com/Gabrielsldev/teste_meutudo/blob/main/COVID-19/imagens/reg_linear_casos_por_pop.png)
 
+Assim, podemos confirmar que o número de casos e que o número de óbitos é maior quando a população do estado também é maior. Mas e em **termos relativos, como os estados estão se saindo?**
