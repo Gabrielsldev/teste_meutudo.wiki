@@ -49,7 +49,7 @@ Algumas das questões que podemos fazer sobre a pandemia da COVID-19 são:
 * **É esperado que estados mais populosos tenham mais casos e óbitos em números absolutos. Mas como os estados se saem em termos relativos?**
 * **Estados com maior número de contaminados possuem, proporcionalmente, maior número de óbitos?**
 
-De acordo com os gráficos gerados podemos tirar algumas conclusões (os dados apresentados vão até o dia 19/01/2021, mas é possível baxar um dataset mais atualizado no site [Coronavírus Brasil](https://covid.saude.gov.br/)):
+De acordo com os gráficos gerados podemos tirar algumas conclusões (os dados apresentados vão até o dia 19/01/2021, mas é possível baixar um dataset mais atualizado no site [Coronavírus Brasil](https://covid.saude.gov.br/)):
 
 O primeiro gráfico mostra o **número de casos acumulados no Brasil:**
 ![Casos Acumulados no Brasil](https://github.com/Gabrielsldev/teste_meutudo/blob/main/COVID-19/imagens/casos_acum_br.png)
@@ -58,7 +58,7 @@ O primeiro gráfico mostra o **número de casos acumulados no Brasil:**
 
 O segundo gráfico mostra o **número de casos casos novos no Brasil:**
 ![Número de casos novos no Brasil](https://github.com/Gabrielsldev/teste_meutudo/blob/main/COVID-19/imagens/casos_novos_br.png)
-* Podemos ver que, após uma queda dos casos novos ente outubro e novembro de 2020, houve uma retomada no número de contaminações a partir de dezembro.
+* Podemos ver que, após uma queda dos casos novos entre outubro e novembro de 2020, houve uma retomada no número de contaminações a partir de dezembro.
   * Essa informação é corroborada pelo primeiro gráfico apresentado, em que é demonstrado que o número total de casos vem crescendo de forma acelerada.
   * Observa-se gaps nesse gráfico. Acredita-se que isso se deve pelo atraso na publicação dos casos em determinados dias da semana, como sábados, domingos e feriados.
 
@@ -83,7 +83,7 @@ Assim, podemos confirmar que o número de casos e que o número de óbitos é ma
 ![Comparação entre número de casos e número de óbitos nos estados.](https://github.com/Gabrielsldev/teste_meutudo/blob/main/COVID-19/imagens/comparacao_casos_obitos.png)
 * De acordo com o gráfico acima, podemos observar que, apesar de SP ser o estado com o maior número absoluto de casos, possui uma baixa proporção entre número de casos e sua população.
   * Isso pode ser resultado de uma política de maior rigor em termos de distanciamento social e lockdown.
-* Podemos observar também que o RJ, apesar de ter um dos menores índice de casos/população, possui o maior índice de óbitos/casos. Ou seja, há um nível baixo de contaminação da população, mas um alto índice de óbitos por contaminados.
+* Podemos observar também que o RJ, apesar de ter um dos menores índices de casos/população, possui o maior índice de óbitos/casos. Ou seja, há um nível baixo de contaminação da população, mas um alto índice de óbitos por contaminados.
 * Já RR apresenta o comportamento oposto. Apesar de ter o maior índice de casos/população, é o segundo menor em óbitos/casos. Ou seja, há um alto nível de contaminação da população, mas um baixo índice de óbitos por casos.
 
 ***
