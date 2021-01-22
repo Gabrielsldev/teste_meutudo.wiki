@@ -82,6 +82,7 @@ Assim, podemos confirmar que o número de casos e que o número de óbitos é ma
 * Podemos observar também que o RJ, apesar de ter um dos menores índice de casos/população, possui o maior índice de óbitos/casos. Ou seja, há um nível baixo de contaminação da população, mas um alto índice de óbitos por contaminados.
 * Já RR apresenta o comportamento oposto. Apesar de ter o maior índice de casos/população, é o segundo menor em óbitos/casos. Ou seja, há um alto nível de contaminação da população, mas um baixo índice de óbitos por casos.
 
+***
 ### Conclusões
 
 Podemos concluir que:
