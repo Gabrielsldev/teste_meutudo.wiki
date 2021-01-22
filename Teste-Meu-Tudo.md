@@ -74,5 +74,7 @@ O quarto gráfico também mostra uma informação que é esperada. O **número d
 
 Assim, podemos confirmar que o número de casos e que o número de óbitos é maior quando a população do estado também é maior. Mas e em **termos relativos, como os estados estão se saindo?**
 
-O quinto gráfico faz uma comparação entre o **número de casos por estado e o número de óbitos por estado:**
+O quinto gráfico faz uma comparação proporcional entre **casos/população e óbitos/casos em cada estado:**
 ![Comparação entre número de casos e número de óbitos nos estados.](https://github.com/Gabrielsldev/teste_meutudo/blob/main/COVID-19/imagens/comparacao_casos_obitos.png)
+* De acordo com o gráfico acima, podemos observar que, apesar de SP ser o estado com o maior número absoluto de casos, possui uma das menores proporções entre número de casos e sua população.
+  * Isso pode ser resultado de uma política de maior rigor em termos de distanciamento social, lockdow
