@@ -76,5 +76,7 @@ Assim, podemos confirmar que o número de casos e que o número de óbitos é ma
 
 O quinto gráfico faz uma comparação proporcional entre **casos/população e óbitos/casos em cada estado:**
 ![Comparação entre número de casos e número de óbitos nos estados.](https://github.com/Gabrielsldev/teste_meutudo/blob/main/COVID-19/imagens/comparacao_casos_obitos.png)
-* De acordo com o gráfico acima, podemos observar que, apesar de SP ser o estado com o maior número absoluto de casos, possui uma das menores proporções entre número de casos e sua população.
-  * Isso pode ser resultado de uma política de maior rigor em termos de distanciamento social, lockdow
+* De acordo com o gráfico acima, podemos observar que, apesar de SP ser o estado com o maior número absoluto de casos, possui uma baixa proporção entre número de casos e sua população.
+  * Isso pode ser resultado de uma política de maior rigor em termos de distanciamento social e lockdown.
+* Podemos observar também que o RJ, apesar de ter um dos menores índice de casos/população, possui o maior índice de óbitos/casos. Ou seja, há um nível baixo de contaminação da população, mas um alto índice de óbitos por contaminados.
+* Já RR apresenta o comportamento oposto. Apesar de ter o maior índice de casos/população, é o segundo menor em óbitos/casos. Ou seja, há um alto nível de contaminação da população, mas um baixo índice de óbitos por casos.
