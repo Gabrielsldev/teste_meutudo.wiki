@@ -7,6 +7,9 @@
 * A aplicação cria gráficos interativos com informações sobre a COVID-19.
 * Os dados utilizados estão disponibilizados para download no site [Coronavírus Brasil](https://covid.saude.gov.br/), no botão **Arquivo CSV**.
 * A aplicação foi desenvolvida utilizando **Python 3.8.5** no sistema **Ubuntu 20.04**.
+* O arquivo a ser executado é o `covid-19.py`, através de linha de comando e com argumentos, conforme especificado abaixo.
+  * O arquivo `covid_modulo.py` contém as funções que são importadas no arquivo `covid-19.py`.
+  * Foi adicionado o arquivo `covid-19_notebook.ipynb` caso o usuário queira executar o programa no Jupyter Notebook.
 
 **NOTA:** Para a utilização da aplicação, é necessário o download do arquivo `.csv` no site [Coronavírus Brasil](https://covid.saude.gov.br/), disponível no botão **Arquivo CSV**. O arquivo `.csv` deve estar no mesmo diretório da aplicação principal `covid-19.py`.
 
@@ -20,4 +23,9 @@
 
 **NOTA:** A aplicação deverá ser executada através de linha de comando fornecendo como argumento o nome do arquivo `.csv` a ser utilizado. A aplicação aceita dois argumentos:
 
-`$ python main.py arg1 arg2`
+`$ python covid-19.py nome_do_arquivo.csv -mapa`
+
+* A aplicação aceita dois argumentos:
+  * O **primeiro argumento** é **obrigatório** e deve ser o nome do arquivo `.csv` retirado do site [Coronavírus Brasil](https://covid.saude.gov.br/).
+  * O **segundo argumento** é **opcional**. Caso o argumento `-mapa` seja passado, será criado um arquivo `.png` com o mapa do Brasil e o número de óbitos por estado.
+    * A criação do mapa pode diminuir a performance da aplicação, por isso foi deixado como padrão a não criação do mapa.
