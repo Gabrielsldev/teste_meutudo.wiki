@@ -4,4 +4,5 @@
 
 ### Descrição
 
+* A aplicação cria gráficos 
 
