@@ -52,3 +52,5 @@ De acordo com os gráficos gerados podemos tirar algumas conclusões:
   * Podemos ver que, após uma queda dos casos novos ente outubro e novembro de 2020, houve uma retomada no número de contaminações a partir de dezembro.
     * Essa informação é corroborada pelo primeiro gráfico apresentado, em que é demonstrado que o número total de casos vem crescendo de forma acelerada.
     * Observa-se gaps nesse gráfico. Acredita-se que isso se deve pelo atraso na publicação dos casos em determinados dias da semana, como sábados, domingos e feriados.
+
+* O terceiro gráfico é interessante, apesar de mostrar uma informação que é esperada. A **concentração do número de óbitos por estado:**
