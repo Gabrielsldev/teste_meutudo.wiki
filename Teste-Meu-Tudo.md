@@ -73,3 +73,6 @@ O quarto gráfico também mostra uma informação que é esperada. O **número d
 ![Regressão Linear](https://github.com/Gabrielsldev/teste_meutudo/blob/main/COVID-19/imagens/reg_linear_casos_por_pop.png)
 
 Assim, podemos confirmar que o número de casos e que o número de óbitos é maior quando a população do estado também é maior. Mas e em **termos relativos, como os estados estão se saindo?**
+
+O quinto gráfico faz uma comparação entre o **número de casos por estado e o número de óbitos por estado:**
+![Comparação entre número de casos e número de óbitos nos estados.](https://github.com/Gabrielsldev/teste_meutudo/blob/main/COVID-19/imagens/comparacao_casos_obitos.png)
