@@ -40,7 +40,12 @@ Quando a aplicação for executada, serão abertos gráficos no navegar com info
 ***
 ### Problemas e Insights
 
-De acordo com os gráficos gerados podemos tirar algumas conclusões:
+Algumas das questões que podemos fazer sobre a pandemia da COVID-19 são:
+* **Estamos em um momento de aceleração ou de desaceleração do número de contaminações?**
+* **É esperado que estados mais populosos tenham mais casos e óbitos em números absolutos. Mas como os estados se saem em termos relativos?**
+* **Estados com maior número de contaminados possuem, proporcionalmente, maior número de óbitos?**
+
+De acordo com os gráficos gerados podemos tirar algumas conclusões (os dados apresentados vão até o dia 19/01/2021, mas é possível baxar um dataset mais atualizado no site [Coronavírus Brasil](https://covid.saude.gov.br/)):
 
 * O primeiro gráfico mostra o **número de casos acumulados no Brasil:**
 ![Casos Acumulados no Brasil](https://github.com/Gabrielsldev/teste_meutudo/blob/main/COVID-19/imagens/casos_acum_br.png)
@@ -54,3 +59,7 @@ De acordo com os gráficos gerados podemos tirar algumas conclusões:
     * Observa-se gaps nesse gráfico. Acredita-se que isso se deve pelo atraso na publicação dos casos em determinados dias da semana, como sábados, domingos e feriados.
 
 * O terceiro gráfico é interessante, apesar de mostrar uma informação que é esperada. A **concentração do número de óbitos por estado:**
+![Mapa - Óbitos por estado](https://github.com/Gabrielsldev/teste_meutudo/blob/main/COVID-19/imagens/obitos_por_estado_mapa.png)
+  * Como é esperado, estados mais populosos concentram um maior número de óbitos. Podemos observar que estados do sudeste como SP, RJ e MG estão entre os estados com maior número de óbitos.
+
+
