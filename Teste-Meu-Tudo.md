@@ -1,6 +1,6 @@
 # TESTE MEU TUDO
 ## _Vaga: Data Scientist_
-###### Desenvolvidor por Gabriel Sobreira Lopes
+###### Desenvolvido por Gabriel Sobreira Lopes
 
 ### Descrição
 
@@ -34,7 +34,7 @@ A aplicação cria gráficos interativos com informações sobre a COVID-19.
 ### Resultados Esperados
 
 Quando a aplicação for executada, serão abertos gráficos no navegar com informações sobre a COVID-19. Os gráficos e suas principais conclusões podem ser vistas abaixo.
-* Também foi feita uma regressão linear para exemplificar sua aplicação, cujo gráfico será criado na pasta `imagens` em formado `.png`.
+* Também foi feita uma regressão linear para exemplificar sua aplicação, cujo gráfico será criado na pasta `imagens` em formato `.png`.
 * Caso o argumento `-mapa` seja passado, será criado um mapa do Brasil na pasta `imagens`, em formato `.png`, com os dados dos óbitos por estado.
 
 ***
@@ -59,7 +59,7 @@ O segundo gráfico mostra o **número de casos casos novos no Brasil:**
   * Observa-se gaps nesse gráfico. Acredita-se que isso se deve pelo atraso na publicação dos casos em determinados dias da semana, como sábados, domingos e feriados.
 
 
-**Assim, fica demontrado que o número de casos está aumentando e que a pandemia ainda está em estágio de aceleração.**
+**Assim, fica demonstrado que o número de casos está aumentando e que a pandemia ainda está em estágio de aceleração.**
 
 O terceiro gráfico é interessante, apesar de mostrar uma informação que é esperada. A **concentração do número de óbitos por estado:**
 ![Mapa - Óbitos por estado](https://github.com/Gabrielsldev/teste_meutudo/blob/main/COVID-19/imagens/obitos_por_estado_mapa.png)
@@ -88,6 +88,6 @@ Assim, podemos confirmar que o número de casos e que o número de óbitos é ma
 Podemos concluir que:
 * A pandemia está em plena aceleração.
 * Estados mais populosos possuem um maior número absoluto de casos, mas isso não se reflete em termos relativos.
-* Estados com maior índice de casos/população não necessariamente possuem um alto índice óbitos/casos.
-* Assim como estados com baixo índice de casos/população não necessariamente possuem um alto índice óbitos/casos.
+* Estados com maior índice de casos/população não necessariamente possuem um alto índice de óbitos/casos.
+* Assim como estados com baixo índice de casos/população não necessariamente possuem um alto índice de óbitos/casos.
   * **Esses resultados mostram que políticas públicas diferentes geram resultados diferentes no nível de contaminação e de óbitos na população, o que reforça a importância da atuação do Estado e das políticas públicas para a contenção da pandemia da COVID-19.**
