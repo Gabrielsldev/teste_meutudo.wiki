@@ -81,3 +81,12 @@ Assim, podemos confirmar que o número de casos e que o número de óbitos é ma
   * Isso pode ser resultado de uma política de maior rigor em termos de distanciamento social e lockdown.
 * Podemos observar também que o RJ, apesar de ter um dos menores índice de casos/população, possui o maior índice de óbitos/casos. Ou seja, há um nível baixo de contaminação da população, mas um alto índice de óbitos por contaminados.
 * Já RR apresenta o comportamento oposto. Apesar de ter o maior índice de casos/população, é o segundo menor em óbitos/casos. Ou seja, há um alto nível de contaminação da população, mas um baixo índice de óbitos por casos.
+
+### Conclusões
+
+Podemos concluir que:
+* A pandemia está em plena aceleração.
+* Estados mais populosos possuem um maior número absoluto de casos, mas isso não se reflete em termos relativos.
+* Estados com maior índice de casos/população não necessariamente possuem um alto índice óbitos/casos.
+* Assim como estados com baixo índice de casos/população não necessariamente possuem um alto índice óbitos/casos.
+  * **Esses resultados mostram que políticas públicas diferentes geram resultados diferentes no nível de contaminação e de óbitos na população, o que reforça a importância da atuação do Estado e das políticas públicas para a contenção da pandemia da COVID-19.**
