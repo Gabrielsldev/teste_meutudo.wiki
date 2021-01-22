@@ -37,5 +37,12 @@ Quando a aplicação for executada, serão abertos gráficos no navegar com info
 * Também foi feita uma regressão linear para exemplificar sua aplicação, cujo gráfico será criado na pasta `imagens` em formado `.png`.
 * Caso o argumento `-mapa` seja passado, será criado um mapa do Brasil na pasta `imagens`, em formato `.png`, com os dados dos óbitos por estado.
 
+***
 ### Problemas e Insights
 
+De acordo com os gráficos gerados podemos tirar algumas conclusões:
+
+* **O primeiro gráfico nos mostra o número de casos acumulados no Brasil:**
+![Casos Acumulados no Brasil](https://github.com/Gabrielsldev/teste_meutudo/blob/main/COVID-19/imagens/casos_acum_br.png)
+  * Podemos observar que a linha encontra-se em plena ascensão, ou seja, o número de casos acumulados no país está crescendo de forma acelerada.
+    * Isso nos mostra que não houve desaceleração da pandemia nas últimas semanas, o que justifica as medidas de isolamento social, o uso de máscara e os demais instrumentos utilizados pelos governos estaduais para tentar conter as contaminações.
