@@ -42,7 +42,13 @@ Quando a aplicação for executada, serão abertos gráficos no navegar com info
 
 De acordo com os gráficos gerados podemos tirar algumas conclusões:
 
-* **O primeiro gráfico nos mostra o número de casos acumulados no Brasil:**
+* O primeiro gráfico mostra o **número de casos acumulados no Brasil:**
 ![Casos Acumulados no Brasil](https://github.com/Gabrielsldev/teste_meutudo/blob/main/COVID-19/imagens/casos_acum_br.png)
   * Podemos observar que a linha encontra-se em plena ascensão, ou seja, o número de casos acumulados no país está crescendo de forma acelerada.
     * Isso nos mostra que não houve desaceleração da pandemia nas últimas semanas, o que justifica as medidas de isolamento social, o uso de máscara e os demais instrumentos utilizados pelos governos estaduais para tentar conter as contaminações.
+
+* O segundo gráfico mostra o **número de casos casos novos no Brasil:**
+![Número de casos novos no Brasil](https://github.com/Gabrielsldev/teste_meutudo/blob/main/COVID-19/imagens/casos_novos_br.png)
+  * Podemos ver que, após uma queda dos casos novos ente outubro e novembro de 2020, houve uma retomada no número de contaminações a partir de dezembro.
+    * Essa informação é corroborada pelo primeiro gráfico apresentado, em que é demonstrado que o número total de casos vem crescendo de forma acelerada.
+    * Observa-se gaps nesse gráfico. Acredita-se que isso se deve pelo atraso na publicação dos casos em determinados dias da semana, como sábados, domingos e feriados.
